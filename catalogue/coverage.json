@@ -1,9 +1,8 @@
 {
-  "generated_at": "2026-12-03T18:53:42+00:00",
+  "generated_at": "2026-12-04T23:58:07+00:00",
   "source_counts": {
     "blocked: robots lookup failed: ConnectionError": 7,
-    "blocked: robots unavailable (403)": 2,
-    "no partner links extracted (JS rendering or source adapter needed)": 1,
+    "blocked: robots unavailable (403)": 3,
     "not html": 1,
     "programme information checked; no structured offers exported": 1
   },
@@ -25,7 +24,7 @@
       "status": "blocked: robots lookup failed: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-03T18:53:42+00:00"
+      "last_checked": "2026-12-04T23:58:07+00:00"
     },
     {
       "source": "nrma_sydney_attractions",
@@ -34,7 +33,7 @@
       "status": "blocked: robots lookup failed: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-03T18:53:42+00:00"
+      "last_checked": "2026-12-04T23:58:07+00:00"
     },
     {
       "source": "nrma_goldcoast_attractions",
@@ -43,7 +42,7 @@
       "status": "blocked: robots lookup failed: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-03T18:53:42+00:00"
+      "last_checked": "2026-12-04T23:58:07+00:00"
     },
     {
       "source": "nrma_melbourne_attractions",
@@ -52,7 +51,7 @@
       "status": "blocked: robots lookup failed: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-03T18:53:42+00:00"
+      "last_checked": "2026-12-04T23:58:07+00:00"
     },
     {
       "source": "nrma_general_attractions",
@@ -61,7 +60,7 @@
       "status": "blocked: robots lookup failed: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-03T18:53:42+00:00"
+      "last_checked": "2026-12-04T23:58:07+00:00"
     },
     {
       "source": "nrma_experiences",
@@ -70,7 +69,7 @@
       "status": "blocked: robots lookup failed: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-03T18:53:42+00:00"
+      "last_checked": "2026-12-04T23:58:07+00:00"
     },
     {
       "source": "nrma_shopping",
@@ -79,7 +78,7 @@
       "status": "blocked: robots lookup failed: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-03T18:53:42+00:00"
+      "last_checked": "2026-12-04T23:58:07+00:00"
     },
     {
       "source": "qantas_shopping",
@@ -88,7 +87,7 @@
       "status": "blocked: robots unavailable (403)",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-03T18:53:42+00:00"
+      "last_checked": "2026-12-04T23:58:07+00:00"
     },
     {
       "source": "qantas_partner_directory",
@@ -97,16 +96,16 @@
       "status": "blocked: robots unavailable (403)",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-03T18:53:42+00:00"
+      "last_checked": "2026-12-04T23:58:07+00:00"
     },
     {
       "source": "everyday_rewards",
       "provider": "everyday",
       "url": "https://www.everyday.com.au/rewards/partners.html",
-      "status": "no partner links extracted (JS rendering or source adapter needed)",
+      "status": "blocked: robots unavailable (403)",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-03T18:53:42+00:00"
+      "last_checked": "2026-12-04T23:58:07+00:00"
     },
     {
       "source": "amex_explorer",
@@ -115,7 +114,7 @@
       "status": "not html",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-03T18:53:42+00:00"
+      "last_checked": "2026-12-04T23:58:07+00:00"
     },
     {
       "source": "optus_subhub",
@@ -124,7 +123,7 @@
       "status": "programme information checked; no structured offers exported",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-03T18:53:42+00:00"
+      "last_checked": "2026-12-04T23:58:07+00:00"
     }
   ],
   "review_queue": [
@@ -175,7 +174,7 @@
     },
     {
       "source": "everyday_rewards",
-      "reason": "Partner listings not exposed as publicly retrievable links",
+      "reason": "blocked: robots unavailable (403)",
       "url": "https://www.everyday.com.au/rewards/partners.html"
     },
     {
