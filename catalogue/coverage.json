@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:05:33+00:00",
+  "generated_at": "2026-12-16T23:27:49+00:00",
   "source_counts": {
     "blocked: robots lookup failed: ConnectionError": 7,
     "blocked: robots unavailable (403)": 4,
@@ -23,7 +23,7 @@
       "status": "blocked: robots lookup failed: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T08:05:33+00:00"
+      "last_checked": "2026-12-16T23:27:49+00:00"
     },
     {
       "source": "nrma_sydney_attractions",
@@ -32,7 +32,7 @@
       "status": "blocked: robots lookup failed: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T08:05:33+00:00"
+      "last_checked": "2026-12-16T23:27:49+00:00"
     },
     {
       "source": "nrma_goldcoast_attractions",
@@ -41,7 +41,7 @@
       "status": "blocked: robots lookup failed: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T08:05:33+00:00"
+      "last_checked": "2026-12-16T23:27:49+00:00"
     },
     {
       "source": "nrma_melbourne_attractions",
@@ -50,7 +50,7 @@
       "status": "blocked: robots lookup failed: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T08:05:33+00:00"
+      "last_checked": "2026-12-16T23:27:49+00:00"
     },
     {
       "source": "nrma_general_attractions",
@@ -59,7 +59,7 @@
       "status": "blocked: robots lookup failed: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T08:05:33+00:00"
+      "last_checked": "2026-12-16T23:27:49+00:00"
     },
     {
       "source": "nrma_experiences",
@@ -68,7 +68,7 @@
       "status": "blocked: robots lookup failed: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T08:05:33+00:00"
+      "last_checked": "2026-12-16T23:27:49+00:00"
     },
     {
       "source": "nrma_shopping",
@@ -77,7 +77,7 @@
       "status": "blocked: robots lookup failed: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T08:05:33+00:00"
+      "last_checked": "2026-12-16T23:27:49+00:00"
     },
     {
       "source": "qantas_shopping",
@@ -86,7 +86,7 @@
       "status": "blocked: robots unavailable (403)",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T08:05:33+00:00"
+      "last_checked": "2026-12-16T23:27:49+00:00"
     },
     {
       "source": "qantas_partner_directory",
@@ -95,7 +95,7 @@
       "status": "blocked: robots unavailable (403)",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T08:05:33+00:00"
+      "last_checked": "2026-12-16T23:27:49+00:00"
     },
     {
       "source": "everyday_rewards",
@@ -104,7 +104,7 @@
       "status": "blocked: robots unavailable (403)",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T08:05:33+00:00"
+      "last_checked": "2026-12-16T23:27:49+00:00"
     },
     {
       "source": "amex_explorer",
@@ -113,7 +113,7 @@
       "status": "not html",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T08:05:33+00:00"
+      "last_checked": "2026-12-16T23:27:49+00:00"
     },
     {
       "source": "optus_subhub",
@@ -122,7 +122,7 @@
       "status": "blocked: robots unavailable (403)",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T08:05:33+00:00"
+      "last_checked": "2026-12-16T23:27:49+00:00"
     }
   ],
   "review_queue": [
