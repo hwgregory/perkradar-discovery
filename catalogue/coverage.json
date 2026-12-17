@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T23:27:49+00:00",
+  "generated_at": "2026-12-17T21:19:05+00:00",
   "source_counts": {
-    "blocked: robots lookup failed: ConnectionError": 7,
+    "network failure: ConnectionError": 7,
     "blocked: robots unavailable (403)": 4,
     "not html": 1
   },
@@ -20,64 +20,64 @@
       "source": "nrma_egift_cards",
       "provider": "nrma",
       "url": "https://benefits.mynrma.com.au/en/things-to-do/egift-cards",
-      "status": "blocked: robots lookup failed: ConnectionError",
+      "status": "network failure: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T23:27:49+00:00"
+      "last_checked": "2026-12-17T21:19:05+00:00"
     },
     {
       "source": "nrma_sydney_attractions",
       "provider": "nrma",
       "url": "https://benefits.mynrma.com.au/en/sydney/attractions",
-      "status": "blocked: robots lookup failed: ConnectionError",
+      "status": "network failure: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T23:27:49+00:00"
+      "last_checked": "2026-12-17T21:19:05+00:00"
     },
     {
       "source": "nrma_goldcoast_attractions",
       "provider": "nrma",
       "url": "https://benefits.mynrma.com.au/en/gold-coast/attractions",
-      "status": "blocked: robots lookup failed: ConnectionError",
+      "status": "network failure: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T23:27:49+00:00"
+      "last_checked": "2026-12-17T21:19:05+00:00"
     },
     {
       "source": "nrma_melbourne_attractions",
       "provider": "nrma",
       "url": "https://benefits.mynrma.com.au/en/melbourne/attractions",
-      "status": "blocked: robots lookup failed: ConnectionError",
+      "status": "network failure: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T23:27:49+00:00"
+      "last_checked": "2026-12-17T21:19:05+00:00"
     },
     {
       "source": "nrma_general_attractions",
       "provider": "nrma",
       "url": "https://benefits.mynrma.com.au/en/things-to-do/attractions",
-      "status": "blocked: robots lookup failed: ConnectionError",
+      "status": "network failure: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T23:27:49+00:00"
+      "last_checked": "2026-12-17T21:19:05+00:00"
     },
     {
       "source": "nrma_experiences",
       "provider": "nrma",
       "url": "https://benefits.mynrma.com.au/en/listing/experiences-and-attractions",
-      "status": "blocked: robots lookup failed: ConnectionError",
+      "status": "network failure: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T23:27:49+00:00"
+      "last_checked": "2026-12-17T21:19:05+00:00"
     },
     {
       "source": "nrma_shopping",
       "provider": "nrma",
       "url": "https://benefits.mynrma.com.au/en/listing/shopping-and-lifestyle",
-      "status": "blocked: robots lookup failed: ConnectionError",
+      "status": "network failure: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T23:27:49+00:00"
+      "last_checked": "2026-12-17T21:19:05+00:00"
     },
     {
       "source": "qantas_shopping",
@@ -86,7 +86,7 @@
       "status": "blocked: robots unavailable (403)",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T23:27:49+00:00"
+      "last_checked": "2026-12-17T21:19:05+00:00"
     },
     {
       "source": "qantas_partner_directory",
@@ -95,7 +95,7 @@
       "status": "blocked: robots unavailable (403)",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T23:27:49+00:00"
+      "last_checked": "2026-12-17T21:19:05+00:00"
     },
     {
       "source": "everyday_rewards",
@@ -104,7 +104,7 @@
       "status": "blocked: robots unavailable (403)",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T23:27:49+00:00"
+      "last_checked": "2026-12-17T21:19:05+00:00"
     },
     {
       "source": "amex_explorer",
@@ -113,7 +113,7 @@
       "status": "not html",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T23:27:49+00:00"
+      "last_checked": "2026-12-17T21:19:05+00:00"
     },
     {
       "source": "optus_subhub",
@@ -122,43 +122,43 @@
       "status": "blocked: robots unavailable (403)",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-16T23:27:49+00:00"
+      "last_checked": "2026-12-17T21:19:05+00:00"
     }
   ],
   "review_queue": [
     {
       "source": "nrma_egift_cards",
-      "reason": "blocked: robots lookup failed: ConnectionError",
+      "reason": "network failure: ConnectionError",
       "url": "https://benefits.mynrma.com.au/en/things-to-do/egift-cards"
     },
     {
       "source": "nrma_sydney_attractions",
-      "reason": "blocked: robots lookup failed: ConnectionError",
+      "reason": "network failure: ConnectionError",
       "url": "https://benefits.mynrma.com.au/en/sydney/attractions"
     },
     {
       "source": "nrma_goldcoast_attractions",
-      "reason": "blocked: robots lookup failed: ConnectionError",
+      "reason": "network failure: ConnectionError",
       "url": "https://benefits.mynrma.com.au/en/gold-coast/attractions"
     },
     {
       "source": "nrma_melbourne_attractions",
-      "reason": "blocked: robots lookup failed: ConnectionError",
+      "reason": "network failure: ConnectionError",
       "url": "https://benefits.mynrma.com.au/en/melbourne/attractions"
     },
     {
       "source": "nrma_general_attractions",
-      "reason": "blocked: robots lookup failed: ConnectionError",
+      "reason": "network failure: ConnectionError",
       "url": "https://benefits.mynrma.com.au/en/things-to-do/attractions"
     },
     {
       "source": "nrma_experiences",
-      "reason": "blocked: robots lookup failed: ConnectionError",
+      "reason": "network failure: ConnectionError",
       "url": "https://benefits.mynrma.com.au/en/listing/experiences-and-attractions"
     },
     {
       "source": "nrma_shopping",
-      "reason": "blocked: robots lookup failed: ConnectionError",
+      "reason": "network failure: ConnectionError",
       "url": "https://benefits.mynrma.com.au/en/listing/shopping-and-lifestyle"
     },
     {
