@@ -1,11 +1,10 @@
 {
-  "generated_at": "2026-12-31T22:42:53+00:00",
+  "generated_at": "2027-01-01T22:48:02+00:00",
   "source_counts": {
     "network failure: ConnectionError": 7,
-    "programme information checked; no structured offers exported": 1,
-    "no partner links extracted (JS rendering or source adapter needed)": 2,
-    "not html": 1,
-    "blocked: robots unavailable (403)": 1
+    "blocked: robots unavailable (403)": 3,
+    "no partner links extracted (JS rendering or source adapter needed)": 1,
+    "not html": 1
   },
   "total_discovered": 239,
   "by_provider": {
@@ -25,7 +24,7 @@
       "status": "network failure: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-31T22:42:53+00:00"
+      "last_checked": "2027-01-01T22:48:02+00:00"
     },
     {
       "source": "nrma_sydney_attractions",
@@ -34,7 +33,7 @@
       "status": "network failure: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-31T22:42:53+00:00"
+      "last_checked": "2027-01-01T22:48:02+00:00"
     },
     {
       "source": "nrma_goldcoast_attractions",
@@ -43,7 +42,7 @@
       "status": "network failure: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-31T22:42:53+00:00"
+      "last_checked": "2027-01-01T22:48:02+00:00"
     },
     {
       "source": "nrma_melbourne_attractions",
@@ -52,7 +51,7 @@
       "status": "network failure: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-31T22:42:53+00:00"
+      "last_checked": "2027-01-01T22:48:02+00:00"
     },
     {
       "source": "nrma_general_attractions",
@@ -61,7 +60,7 @@
       "status": "network failure: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-31T22:42:53+00:00"
+      "last_checked": "2027-01-01T22:48:02+00:00"
     },
     {
       "source": "nrma_experiences",
@@ -70,7 +69,7 @@
       "status": "network failure: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-31T22:42:53+00:00"
+      "last_checked": "2027-01-01T22:48:02+00:00"
     },
     {
       "source": "nrma_shopping",
@@ -79,25 +78,25 @@
       "status": "network failure: ConnectionError",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-31T22:42:53+00:00"
+      "last_checked": "2027-01-01T22:48:02+00:00"
     },
     {
       "source": "qantas_shopping",
       "provider": "qantas",
       "url": "https://shopping.qantas.com/how-it-works",
-      "status": "programme information checked; no structured offers exported",
+      "status": "blocked: robots unavailable (403)",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-31T22:42:53+00:00"
+      "last_checked": "2027-01-01T22:48:02+00:00"
     },
     {
       "source": "qantas_partner_directory",
       "provider": "qantas",
       "url": "https://shopping.qantas.com/",
-      "status": "no partner links extracted (JS rendering or source adapter needed)",
+      "status": "blocked: robots unavailable (403)",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-31T22:42:53+00:00"
+      "last_checked": "2027-01-01T22:48:02+00:00"
     },
     {
       "source": "everyday_rewards",
@@ -106,7 +105,7 @@
       "status": "no partner links extracted (JS rendering or source adapter needed)",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-31T22:42:53+00:00"
+      "last_checked": "2027-01-01T22:48:02+00:00"
     },
     {
       "source": "amex_explorer",
@@ -115,7 +114,7 @@
       "status": "not html",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-31T22:42:53+00:00"
+      "last_checked": "2027-01-01T22:48:02+00:00"
     },
     {
       "source": "optus_subhub",
@@ -124,7 +123,7 @@
       "status": "blocked: robots unavailable (403)",
       "items": 0,
       "new": 0,
-      "last_checked": "2026-12-31T22:42:53+00:00"
+      "last_checked": "2027-01-01T22:48:02+00:00"
     }
   ],
   "review_queue": [
@@ -165,12 +164,12 @@
     },
     {
       "source": "qantas_shopping",
-      "reason": "Programme information only; personalised or tier-specific offers not publicly harvestable by this adapter",
+      "reason": "blocked: robots unavailable (403)",
       "url": "https://shopping.qantas.com/how-it-works"
     },
     {
       "source": "qantas_partner_directory",
-      "reason": "Partner listings not exposed as publicly retrievable links",
+      "reason": "blocked: robots unavailable (403)",
       "url": "https://shopping.qantas.com/"
     },
     {
